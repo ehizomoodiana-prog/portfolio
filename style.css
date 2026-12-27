@@ -44,4 +44,5 @@ footer{height:320px;background:linear-gradient(var(--pine),#0f2a1f00 45%),url(im
 @keyframes drop{to{transform:translate(80px,105vh) rotate(500deg)}}
 .drop{position:fixed;top:-30px;width:2px;height:22px;background:#a9d8f5;opacity:.6;pointer-events:none;z-index:5;animation:rain .9s linear infinite}
 @keyframes rain{to{transform:translateY(110vh)}}
+
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.drop{display:none}}
