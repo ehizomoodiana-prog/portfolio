@@ -58,3 +58,4 @@ Object.keys(on).forEach(k=>$('#'+k).onclick=e=>{on[k]=!on[k];e.currentTarget.set
 if(k==='night'){document.body.classList.toggle('night',on.night);}
 if(k==='rain'){document.querySelectorAll('.drop').forEach(d=>d.remove());if(on.rain)for(let i=0;i<70;i++){const d=el('i','drop');d.style.left=Math.random()*100+'vw';d.style.animationDelay=-Math.random()+'s';document.body.append(d)}}
 audio()});
+
